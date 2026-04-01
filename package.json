@@ -1,0 +1,16 @@
+{
+  "name": "nuxt-rsr",
+  "version": "0.1.0",
+  "license": "MIT",
+  "private": true,
+  "description": "Remote-Side Rendering for Nuxt 4 micro-frontends",
+  "keywords": [
+    "nuxt",
+    "nuxt4",
+    "micro-frontend",
+    "microfrontend",
+    "rsr",
+    "remote-side-rendering",
+    "ssr"
+  ]
+}
